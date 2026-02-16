@@ -2,5 +2,21 @@
 
 *{
   font-family: "Inter", sans-serif;
-
 }
+
+body{
+    padding: 0;
+    margin: 0;
+}
+
+.bg-img {
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.3)),
+    url(sources/banner-image.png);
+  background-size: cover;
+  background-position: center;
+background-repeat: no-repeat;
+  min-height: 500px; 
+  width: 100vw;
+  
+}          
+    
